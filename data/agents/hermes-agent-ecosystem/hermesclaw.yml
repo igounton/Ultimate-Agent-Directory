@@ -4,8 +4,8 @@ description: Community bridge that lets Hermes Agent and OpenClaw run on the sam
   WeChat account. Useful for migration, side-by-side testing, or operating both
   runtimes from a shared Chinese messaging surface.
 github_repo: AaronWong1999/hermesclaw
-last_updated: '2026-08-24'
-github_stars: 739
+last_updated: '2026-09-30'
+github_stars: 745
 is_archived: false
 category: hermes-agent-ecosystem
 added_date: '2026-05-04'

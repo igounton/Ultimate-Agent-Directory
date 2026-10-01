@@ -5,8 +5,8 @@ description: A Python agent framework that brings Pydantic's famous type safety 
   type-safe, well-structured agent development with automatic validation and error
   handling.
 github_repo: pydantic/pydantic-ai
-github_stars: 19939
-last_updated: '2026-09-15'
+github_stars: 20300
+last_updated: '2026-10-01'
 is_archived: false
 category: open-source-frameworks
 added_date: '2025-11-05'
