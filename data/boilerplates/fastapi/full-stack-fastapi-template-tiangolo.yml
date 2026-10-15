@@ -16,8 +16,8 @@ tags:
   - postgresql
   - docker
 github_repo: fastapi/full-stack-fastapi-template
-github_stars: 45828
-last_updated: '2026-10-01'
+github_stars: 45987
+last_updated: '2026-10-08'
 is_archived: false
 license: MIT
 key_features:

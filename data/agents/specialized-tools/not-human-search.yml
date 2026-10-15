@@ -7,7 +7,7 @@ description: Agent-first search engine that indexes 8,000+ MCP servers and other
   Includes verify_mcp live JSON-RPC probe. Queryable via MCP, REST API, or browser.
   Listed in the official MCP registry as `ai.nothumansearch/search`.
 github_repo: unitedideas/nothumansearch
-github_stars: 8
+github_stars: 9
 last_updated: '2026-08-25'
 is_archived: false
 category: specialized-tools

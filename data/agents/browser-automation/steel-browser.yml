@@ -5,8 +5,8 @@ description: Open-source browser API and sandbox for AI agents and web automatio
   automation tooling for agent applications.
 github_repo: steel-dev/steel-browser
 documentation_url: https://steel.dev
-github_stars: 7715
-last_updated: '2026-09-28'
+github_stars: 7805
+last_updated: '2026-10-13'
 is_archived: false
 category: browser-automation
 tags:

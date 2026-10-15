@@ -5,7 +5,7 @@ description: Open-source high-performance execution engine for agentic workflows
   support for complex agent task graphs.
 github_repo: harvard-cns/orla
 documentation_url: https://orlaserver.github.io/
-github_stars: 258
+github_stars: 259
 last_updated: '2026-09-17'
 is_archived: false
 category: open-source-frameworks

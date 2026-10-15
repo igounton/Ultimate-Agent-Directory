@@ -4,8 +4,8 @@ description: OpenTelemetry plugin for Hermes Agent with examples for sending tra
   and telemetry to observability backends such as Arize Phoenix, Grafana Tempo,
   Jaeger, Langfuse, OpenInference, SigNoz, and related OTel-compatible systems.
 github_repo: briancaffey/hermes-otel
-last_updated: '2026-09-29'
-github_stars: 69
+last_updated: '2026-10-14'
+github_stars: 75
 is_archived: false
 category: hermes-agent-ecosystem
 added_date: '2026-05-04'

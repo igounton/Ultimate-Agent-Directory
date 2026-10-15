@@ -7,7 +7,7 @@ description: Battle-tested workspace template for OpenClaw with a pre-configured
   rules, and reaction-matrix.json for emergent agent-to-agent event triggers.
 github_repo: jeffweisbein/openclaw-starter-kit
 last_updated: '2026-09-13'
-github_stars: 71
+github_stars: 70
 is_archived: false
 category: openclaw-ecosystem
 added_date: '2026-03-09'
