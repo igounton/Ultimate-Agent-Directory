@@ -5,8 +5,8 @@ description: Vision-driven UI automation framework for web and mobile interfaces
   that interacts with UI through visual understanding.
 github_repo: web-infra-dev/midscene
 documentation_url: https://midscenejs.com
-github_stars: 15266
-last_updated: '2026-10-14'
+github_stars: 15453
+last_updated: '2026-10-30'
 is_archived: false
 category: browser-automation
 tags:

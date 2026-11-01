@@ -14,9 +14,9 @@ tags:
   - authentication
   - admin-dashboard
 github_repo: pocketbase/pocketbase
-github_stars: 61414
-last_updated: '2026-10-14'
-is_archived: false
+github_stars: 61620
+last_updated: '2026-10-26'
+is_archived: true
 license: MIT
 pricing: free
 added_date: '2026-05-04'

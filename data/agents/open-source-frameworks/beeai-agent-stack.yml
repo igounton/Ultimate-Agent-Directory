@@ -5,8 +5,8 @@ description: Open infrastructure for deploying and sharing AI agents without ven
   routing, storage, deployment, and Kubernetes-oriented infrastructure.
 github_repo: i-am-bee/agentstack
 documentation_url: https://agentstack.beeai.dev
-github_stars: 1172
-last_updated: '2026-10-13'
+github_stars: 1175
+last_updated: '2026-10-31'
 is_archived: false
 category: open-source-frameworks
 tags:

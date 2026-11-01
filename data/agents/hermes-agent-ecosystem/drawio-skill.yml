@@ -5,7 +5,7 @@ description: Portable Agent Skill that generates draw.io diagrams from natural
   Claude Code, OpenAI Codex, and SkillsMP-compatible runtimes.
 github_repo: Agents365-ai/drawio-skill
 last_updated: '2026-10-11'
-github_stars: 10149
+github_stars: 10482
 is_archived: false
 category: hermes-agent-ecosystem
 added_date: '2026-05-04'
