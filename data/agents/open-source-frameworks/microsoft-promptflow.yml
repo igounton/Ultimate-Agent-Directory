@@ -5,8 +5,8 @@ description: Microsoft's open-source toolkit for developing, testing, evaluating
   Python code, tools, evaluation, tracing, and deployment workflows.
 github_repo: microsoft/promptflow
 documentation_url: https://microsoft.github.io/promptflow/
-github_stars: 11258
-last_updated: '2026-10-31'
+github_stars: 11265
+last_updated: '2026-11-11'
 is_archived: false
 category: open-source-frameworks
 tags:

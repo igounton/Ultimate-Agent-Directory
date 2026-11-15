@@ -5,8 +5,8 @@ description: Prefect's ambient intelligence Python library for building AI funct
   classification, extraction, and agent behavior with typed Python interfaces.
 github_repo: PrefectHQ/marvin
 documentation_url: https://marvin.mintlify.app
-github_stars: 6207
-last_updated: '2026-10-27'
+github_stars: 6204
+last_updated: '2026-11-01'
 is_archived: false
 category: open-source-frameworks
 tags:

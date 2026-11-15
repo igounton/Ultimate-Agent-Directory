@@ -5,8 +5,8 @@ description: Rust framework for fast streaming indexing, querying, RAG, and agen
   pipelines and agent workflows.
 github_repo: bosun-ai/swiftide
 documentation_url: https://swiftide.rs
-github_stars: 800
-last_updated: '2026-10-30'
+github_stars: 805
+last_updated: '2026-11-13'
 is_archived: false
 category: open-source-frameworks
 tags:

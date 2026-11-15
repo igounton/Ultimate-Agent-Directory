@@ -4,8 +4,8 @@ description: Local-first TUI and CLI for AI coding-agent trace logs. Agenttrace 
   local agent traces into cost, token, latency, and health regression reports for
   debugging coding-agent workflows.
 github_repo: luoyuctl/agenttrace
-github_stars: 153
-last_updated: '2026-10-26'
+github_stars: 156
+last_updated: '2026-11-03'
 is_archived: false
 category: specialized-tools
 type: tool

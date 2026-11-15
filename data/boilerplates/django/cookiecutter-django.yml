@@ -14,8 +14,8 @@ tags:
   - postgresql
   - docker
 github_repo: cookiecutter/cookiecutter-django
-github_stars: 13635
-last_updated: '2026-10-31'
+github_stars: 13636
+last_updated: '2026-11-14'
 is_archived: false
 license: BSD-3-Clause
 key_features:
