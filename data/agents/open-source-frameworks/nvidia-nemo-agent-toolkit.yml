@@ -5,8 +5,8 @@ description: NVIDIA open-source library for connecting and optimizing teams of A
   multi-agent workflows that use NVIDIA AI infrastructure.
 github_repo: NVIDIA/NeMo-Agent-Toolkit
 documentation_url: https://docs.nvidia.com/nemo/agent-toolkit/latest/
-github_stars: 2706
-last_updated: '2026-11-14'
+github_stars: 2719
+last_updated: '2026-11-30'
 is_archived: false
 category: open-source-frameworks
 tags:

@@ -5,8 +5,8 @@ description: Browserbase SDK for building browser agents on top of Playwright. S
   deterministic browser automation with natural-language instructions.
 github_repo: browserbase/stagehand
 documentation_url: https://stagehand.dev
-github_stars: 26054
-last_updated: '2026-11-14'
+github_stars: 26207
+last_updated: '2026-12-01'
 is_archived: false
 category: browser-automation
 tags:

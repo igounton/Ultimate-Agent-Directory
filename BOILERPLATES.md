@@ -3,7 +3,7 @@
 <div align="center">
 
 ![Total Entries](https://img.shields.io/badge/Boilerplates-132-blue?style=for-the-badge&logo=github&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Updated-November_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Updated-December_2026-purple?style=for-the-badge&logo=calendar&logoColor=white)
 
 **A curated collection of production-ready boilerplates, starter kits, and project templates organized by ecosystem.**
 
@@ -64,7 +64,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
-| [**create-t3-app**](https://github.com/t3-oss/create-t3-app) | 29.2K | MIT | The TypeScript standard for Next.js development, offering an interactive CLI with modular architecture. |
+| [**create-t3-app**](https://github.com/t3-oss/create-t3-app) | 29.3K | MIT | The TypeScript standard for Next.js development, offering an interactive CLI with modular architecture. |
 | [**React Starter Kit (Kriasoft)**](https://github.com/kriasoft/react-starter-kit) | 23.7K | MIT | Performance-focused edge-native starter with Cloudflare Workers deployment. |
 | [**Vercel AI Chatbot**](https://github.com/vercel/chatbot) | 21.1K | - | Hackable Next.js AI chatbot template from Vercel built with the AI SDK, multi-provider model support, chat history persistence, blob storage,... |
 | [**Vercel SaaS Starter (Next.js SaaS Starter)**](https://github.com/nextjs/saas-starter) | 16.3K | MIT | Official Next.js pattern from Vercel, minimal but authoritative. Intentionally minimal, serving as a clean foundation to build upon. |
@@ -78,7 +78,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | [**Relivator**](https://github.com/reliverse/relivator) | 1.6K | MIT | Modern SaaS e-commerce starter leveraging the latest Next.js 15 and React 19 features with comprehensive payment integration and shadcn/ui components. |
 | [**Nextacular**](https://github.com/nextacular/nextacular) | 1.4K | MIT | Open-source starter kit for building full-stack multi-tenant SaaS platforms with workspaces and custom domain support. |
 | [**Vercel Gemini Chatbot**](https://github.com/vercel-labs/gemini-chatbot) | 1.4K | - | Vercel Labs Next.js AI chatbot template using the AI SDK with Gemini defaults, alternative provider support, chat history persistence, blob... |
-| [**Supabase + Next.js Starter**](https://github.com/KolbySisk/next-supabase-stripe-starter) | 819 | MIT | High-quality SaaS starter leveraging Supabase as a backend-as-a-service for authentication, database, and storage. |
+| [**Supabase + Next.js Starter**](https://github.com/KolbySisk/next-supabase-stripe-starter) | 820 | MIT | High-quality SaaS starter leveraging Supabase as a backend-as-a-service for authentication, database, and storage. |
 | [**Vercel AI SDK Reasoning Starter**](https://github.com/vercel-labs/ai-sdk-reasoning-starter) | 181 | - | Next.js chatbot starter from Vercel Labs designed for reasoning models, with AI SDK integrations, multi-provider model support, streaming UI,... |
 | [**AI Starter Kit for Next.js**](https://github.com/AIStarterKit/ai-saas-starter-kit-nextjs) | 46 | MIT | Open-source AI SaaS starter for Next.js with Tailwind CSS, Drizzle, NextAuth, Stripe, and AI API integrations for text, image, code, and video... |
 | [**Turbo 2025**](https://github.com/dougwithseismic/turbo-2025) | 8 | - | Turborepo-based full-stack starter with Next.js, React Server Components, Tailwind CSS, Supabase, dark mode, real-time synchronization, and an... |
@@ -145,7 +145,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
 | [**Wasp Framework**](https://github.com/wasp-lang/wasp) | 18.8K | MIT | Closest to Rails in JavaScript with DSL configuration. |
-| [**Open SaaS**](https://github.com/wasp-lang/open-saas) | 16.3K | MIT | Best free complete SaaS starter. Represents a shift towards "configuration-as-code" frameworks. Built on Wasp, a distinct DSL (Domain Specific... |
+| [**Open SaaS**](https://github.com/wasp-lang/open-saas) | 16.5K | MIT | Best free complete SaaS starter. Represents a shift towards "configuration-as-code" frameworks. Built on Wasp, a distinct DSL (Domain Specific... |
 
 <a id="nuxt"></a>
 
@@ -174,7 +174,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | [**CMSaasStarter**](https://github.com/scosman/CMSaasStarter) | 2.4K | MIT | Full-featured SvelteKit + Supabase SaaS starter with marketing pages. A modern SaaS template leveraging Svelte's simplicity and full-stack... |
 | [**SvelteKit Auth Starter**](https://github.com/delay/sveltekit-auth) | 280 | MIT | Authentication-focused SvelteKit starter with Lucia Auth and Prisma. |
 | [**SvelteKit Blog App**](https://github.com/pro7tech/sveltekit-blog-app) | 82 | MIT | Full-featured SvelteKit starter with blog functionality and modern tooling. |
-| [**Startino SaaS Starter**](https://github.com/startino/saas-starter) | 39 | MIT | High-potential, bleeding-edge SvelteKit starter adopting Svelte 5. |
+| [**Startino SaaS Starter**](https://github.com/startino/saas-starter) | 40 | MIT | High-potential, bleeding-edge SvelteKit starter adopting Svelte 5. |
 | [**sveltekit-saas (Glench)**](https://github.com/Glench/sveltekit-saas) | 26 | MIT | Community SvelteKit SaaS starter with authentication and payments. |
 
 <a id="nodejs"></a>
@@ -185,12 +185,12 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
-| [**Payload CMS**](https://github.com/payloadcms/payload) | 45.8K | MIT | Modern Node.js headless CMS with TypeScript-first approach, code-first schema definition, and built-in authentication with React admin panel. |
-| [**Directus**](https://github.com/directus/directus) | 38.7K | BSL-1.1 | Open-source data platform and headless CMS with REST and GraphQL APIs auto-generated from database schema, Vue.js admin dashboard, and SQL... |
+| [**Payload CMS**](https://github.com/payloadcms/payload) | 46.1K | MIT | Modern Node.js headless CMS with TypeScript-first approach, code-first schema definition, and built-in authentication with React admin panel. |
+| [**Directus**](https://github.com/directus/directus) | 38.8K | BSL-1.1 | Open-source data platform and headless CMS with REST and GraphQL APIs auto-generated from database schema, Vue.js admin dashboard, and SQL... |
 | [**hackathon-starter**](https://github.com/sahat/hackathon-starter) | 35.3K | MIT | The classic Node.js boilerplate with comprehensive OAuth integrations, one of the most starred full-stack starters on GitHub. |
 | [**MEAN Stack Starter (Linnovate)**](https://github.com/linnovate/mean) | 12K | Open Source | Classic full-stack JavaScript starter with Angular and MongoDB. |
 | [**Brocoders NestJS Boilerplate**](https://github.com/Brocoders/nestjs-boilerplate) | 4.4K | MIT | Comprehensive NestJS boilerplate with multi-database support. |
-| [**Extro (TurboStarter)**](https://github.com/turbostarter/extro) | 414 | MIT | Specialized starter for building cross-browser extensions supporting Chrome, Firefox, and Edge with WXT framework and hot-reloading. |
+| [**Extro (TurboStarter)**](https://github.com/turbostarter/extro) | 413 | MIT | Specialized starter for building cross-browser extensions supporting Chrome, Firefox, and Edge with WXT framework and hot-reloading. |
 | [**Bun Elysia Boilerplate**](https://github.com/ImJustLucas/bun-elysia-boilerplate) | 37 | MIT | TypeScript REST API starter using Bun and Elysia with JWT authentication, cookie and CORS handling, security middleware, MongoDB through Mongoose,... |
 | [**Clean Elysia**](https://github.com/aolus-software/clean-elysia) | 24 | MIT | Clean-architecture Elysia and Bun backend starter with Drizzle, PostgreSQL, Redis caching and rate limiting, background jobs, analytics,... |
 | [**Bun Hono Boilerplate**](https://github.com/alex-michaud/bun-hono-boilerplate) | 17 | MIT | Bun and Hono backend boilerplate with Prisma, Better Auth, OpenAPI and Swagger documentation, Biome linting, API client generation, and MCP server... |
@@ -207,8 +207,8 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
-| [**Starlight**](https://github.com/withastro/starlight) | 9.6K | MIT | Official Astro documentation site template with sidebar navigation, search, i18n, Markdown and MDX content support, dark-mode UI, and docs-focused... |
-| [**AstroWind**](https://github.com/arthelokyo/astrowind) | 6.1K | MIT | Feature-rich Astro and Tailwind CSS template for websites and SaaS landing pages, with blog support, i18n, SEO, multiple page layouts, dark-mode... |
+| [**Starlight**](https://github.com/withastro/starlight) | 9.7K | MIT | Official Astro documentation site template with sidebar navigation, search, i18n, Markdown and MDX content support, dark-mode UI, and docs-focused... |
+| [**AstroWind**](https://github.com/arthelokyo/astrowind) | 6.2K | MIT | Feature-rich Astro and Tailwind CSS template for websites and SaaS landing pages, with blog support, i18n, SEO, multiple page layouts, dark-mode... |
 | [**AstroPaper**](https://github.com/satnaing/astro-paper) | 5.2K | MIT | Minimal Astro blog template with TypeScript, content collections, dark-mode support, search, accessibility-minded defaults, SEO metadata, and... |
 | [**bSaaS**](https://tailkits.com/templates/bsaas/) | - | Commercial | Astro SaaS website template with 10+ pre-built pages, marketing-focused design, SEO optimization, responsive layouts, and included Figma assets... |
 | [**LaunchFa.st**](https://launchfa.st/) | - | - | Multi-framework SaaS starter kit supporting Astro, Next.js, and SvelteKit variants with payment integration, authentication, and marketing components. |
@@ -233,10 +233,10 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
-| [**Full Stack FastAPI Template (Tiangolo)**](https://github.com/fastapi/full-stack-fastapi-template) | 46.2K | MIT | Popular full-stack FastAPI template (40k+ stars) that defines a standard for modern Python web development. |
-| [**FastAPI Best Practices**](https://github.com/zhanymkanov/fastapi-best-practices) | 18.3K | - | Community-maintained FastAPI architecture reference covering project structure, async patterns, dependency injection, background tasks, security,... |
+| [**Full Stack FastAPI Template (Tiangolo)**](https://github.com/fastapi/full-stack-fastapi-template) | 46.4K | MIT | Popular full-stack FastAPI template (40k+ stars) that defines a standard for modern Python web development. |
+| [**FastAPI Best Practices**](https://github.com/zhanymkanov/fastapi-best-practices) | 18.4K | - | Community-maintained FastAPI architecture reference covering project structure, async patterns, dependency injection, background tasks, security,... |
 | [**Full Stack AI Agent Template**](https://github.com/vstorm-co/full-stack-ai-agent-template) | 2.0K | MIT | Production-ready FastAPI and Next.js AI agent template with multiple agent frameworks, RAG pipelines, streaming chat, JWT/OAuth authentication,... |
-| [**FastAPI Microservices**](https://github.com/Kludex/fastapi-microservices) | 550 | MIT | FastAPI microservices template showing async service structure, database migrations, Docker Compose orchestration, and inter-service HTTP... |
+| [**FastAPI Microservices**](https://github.com/Kludex/fastapi-microservices) | 549 | MIT | FastAPI microservices template showing async service structure, database migrations, Docker Compose orchestration, and inter-service HTTP... |
 
 <a id="django"></a>
 
@@ -276,12 +276,12 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
-| [**Filament**](https://github.com/filamentphp/filament) | 32.5K | MIT | Laravel admin panel and application builder with Livewire-powered resources, forms, tables, actions, notifications, dashboards, and CRUD tooling... |
-| [**Wave (The DevDojo)**](https://github.com/thedevdojo/wave) | 6.6K | MIT | Less of a boilerplate and more of a "SaaS-in-a-Box." Provides a fully functional application that requires customization rather than construction.... |
+| [**Filament**](https://github.com/filamentphp/filament) | 32.6K | MIT | Laravel admin panel and application builder with Livewire-powered resources, forms, tables, actions, notifications, dashboards, and CRUD tooling... |
+| [**Wave (The DevDojo)**](https://github.com/thedevdojo/wave) | 6.5K | MIT | Less of a boilerplate and more of a "SaaS-in-a-Box." Provides a fully functional application that requires customization rather than construction.... |
 | [**Laravel Jetstream**](https://github.com/laravel/jetstream) | 4.1K | MIT | Official Laravel application scaffolding with Tailwind CSS, Livewire or Inertia-based stacks, two-factor authentication, API token management,... |
 | [**laravel/react-starter-kit (Official)**](https://github.com/laravel/react-starter-kit) | 901 | MIT | Official Laravel starter with React 19 and modern tooling. |
-| [**nunomaduro/laravel-starter-kit**](https://github.com/nunomaduro/laravel-starter-kit) | 888 | MIT | Ultra-strict TypeScript Laravel starter. |
-| [**laravel/vue-starter-kit (Official)**](https://github.com/laravel/vue-starter-kit) | 658 | MIT | Official Laravel starter with Vue 3 and Inertia. |
+| [**nunomaduro/laravel-starter-kit**](https://github.com/nunomaduro/laravel-starter-kit) | 887 | MIT | Ultra-strict TypeScript Laravel starter. |
+| [**laravel/vue-starter-kit (Official)**](https://github.com/laravel/vue-starter-kit) | 656 | MIT | Official Laravel starter with Vue 3 and Inertia. |
 | [**Larafast**](https://larafast.com/) | - | Commercial | Commercial Laravel SaaS boilerplate with Filament admin, billing, multi-tenancy, Livewire-based interactions, authentication, SEO, blog, and... |
 | [**Laravel Spark**](https://spark.laravel.com/) | - | Commercial | Official commercial Laravel SaaS starter focused on subscription billing, with Stripe and Paddle support, billing portal flows, team billing,... |
 
@@ -321,11 +321,11 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
 | [**PocketBase**](https://github.com/pocketbase/pocketbase) | 61.6K | MIT | Go backend framework with embedded SQLite database, realtime subscriptions, REST APIs, file storage, authentication, admin UI, and an embeddable... |
-| [**Encore**](https://github.com/encoredev/encore) | 12.7K | MPL-2.0 | Backend development platform and Go framework with type-safe APIs, built-in infrastructure provisioning, secrets management, distributed tracing,... |
+| [**Encore**](https://github.com/encoredev/encore) | 12.8K | MPL-2.0 | Backend development platform and Go framework with type-safe APIs, built-in infrastructure provisioning, secrets management, distributed tracing,... |
 | [**Goravel**](https://github.com/goravel/goravel) | 4.9K | MIT | Laravel-inspired Go web framework and starter ecosystem with ORM, queues, scheduler, file storage, JWT authentication, CLI commands, and... |
-| [**gofiber/recipes**](https://github.com/gofiber/recipes) | 3.5K | MIT | Official Go Fiber examples with React SPA patterns. |
+| [**gofiber/recipes**](https://github.com/gofiber/recipes) | 3.4K | MIT | Official Go Fiber examples with React SPA patterns. |
 | [**Goyave**](https://github.com/go-goyave/goyave) | 1.8K | MIT | Opinionated Go REST API framework and starter template with routing, validation, authentication middleware, CORS, database integration, testing... |
-| [**go-echo-templ-htmx**](https://github.com/emarifer/go-echo-templ-htmx) | 297 | MIT | Full-stack Go starter with Echo framework and HTMX for minimal JavaScript interactivity. |
+| [**go-echo-templ-htmx**](https://github.com/emarifer/go-echo-templ-htmx) | 298 | MIT | Full-stack Go starter with Echo framework and HTMX for minimal JavaScript interactivity. |
 | [**SaaS Startup Kit (Go)**](https://github.com/go-saas/kit) | 293 | Apache-2.0 | Go SaaS starter kit for building scalable multi-tenant applications with microservice-compatible architecture and modern Go patterns. |
 | [**Go React TypeScript Template**](https://github.com/AkashRajpurohit/go-react-typescript-template) | 15 | MIT | Minimalist starter prioritizing simplicity and the standard library. |
 | [**fiber-go-template (Official)**](https://github.com/gofiber/template) | - | MIT | Official Go Fiber template with full-stack features including Swagger docs, database migrations, Docker deployment, and JWT authentication. |
@@ -342,11 +342,11 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 
 | Name | Stars | License | Description |
 |------|-------|---------|-------------|
-| [**Dioxus**](https://github.com/DioxusLabs/dioxus) | 39.8K | MIT | Full-stack Rust for web, desktop, and mobile from one codebase. |
-| [**Loco (The One-Person Framework)**](https://github.com/loco-rs/loco) | 9.6K | Apache 2.0 | Explicitly aims to replicate the developer experience of Rails within Rust. |
+| [**Dioxus**](https://github.com/DioxusLabs/dioxus) | 40K | MIT | Full-stack Rust for web, desktop, and mobile from one codebase. |
+| [**Loco (The One-Person Framework)**](https://github.com/loco-rs/loco) | 9.7K | Apache 2.0 | Explicitly aims to replicate the developer experience of Rails within Rust. |
 | [**Pavex**](https://github.com/LukeMathWalker/pavex) | 2.1K | Apache-2.0 | Rust web framework and starter toolkit that generates an application project from an API blueprint, emphasizing compile-time correctness,... |
 | [**Rustzen Admin**](https://github.com/idaibin/rustzen-admin) | 173 | MIT | Decoupled starter focusing on the React/Rust interface. |
-| [**Leptos start-axum (Official)**](https://github.com/leptos-rs/start-axum) | 90 | Unlicense | Official Leptos template with Axum backend. |
+| [**Leptos start-axum (Official)**](https://github.com/leptos-rs/start-axum) | 91 | Unlicense | Official Leptos template with Axum backend. |
 
 ---
 
@@ -363,7 +363,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 | [**Clean Architecture by Jason Taylor**](https://github.com/jasontaylordev/CleanArchitecture) | 20.7K | MIT | ASP.NET Core Clean Architecture template with CQRS, MediatR-style application layers, validation, Entity Framework Core, identity management, and... |
 | [**ABP Framework**](https://github.com/abpframework/abp) | 14.5K | - | Modular ASP.NET Core application framework and startup template ecosystem with DDD patterns, multi-tenancy, authorization, UI options, background... |
 | [**eShop**](https://github.com/dotnet/eShop) | 11K | MIT | Official Microsoft reference microservices application using .NET Aspire, multiple services, event-driven architecture, CQRS-style patterns,... |
-| [**.NET Aspire**](https://github.com/microsoft/aspire) | 6.4K | MIT | Official Microsoft cloud-ready stack for distributed .NET apps with service discovery, health checks, telemetry, orchestration, dashboard tooling,... |
+| [**.NET Aspire**](https://github.com/microsoft/aspire) | 6.5K | MIT | Official Microsoft cloud-ready stack for distributed .NET apps with service discovery, health checks, telemetry, orchestration, dashboard tooling,... |
 | [**FastEndpoints**](https://github.com/FastEndpoints/FastEndpoints) | 6.0K | MIT | High-performance ASP.NET Core endpoint framework and starter toolkit using a request-endpoint-response pattern with JWT auth, validation, Swagger... |
 | [**NetCoreTemplates React SPA**](https://github.com/NetCoreTemplates/react-spa) | 61 | MIT | Modern .NET 10 + React 19 starter with ServiceStack integration. |
 | [**Official Blazor Template**](https://learn.microsoft.com/en-us/aspnet/core/blazor/) | - | MIT | Official .NET Blazor template with multiple render modes including Static SSR, Interactive Server (SignalR), and WebAssembly with built-in... |
@@ -401,7 +401,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 |------|-------|---------|-------------|
 | [**Ignite (Infinite Red)**](https://github.com/infinitered/ignite) | 20K | - | The de-facto standard for React Native development. |
 | [**Solito**](https://github.com/nandorojo/solito) | 4.1K | - | Cross-platform React Native and Next.js starter toolkit for sharing navigation and routing patterns between Expo native apps and web applications... |
-| [**MakerKit Expo Supabase Kit**](https://github.com/makerkit/react-native-expo-turbo-saas-kit) | 136 | MIT | MakerKit Expo and React Native starter with Supabase auth, protected routes, TypeScript, user profile management, and shared conventions intended... |
+| [**MakerKit Expo Supabase Kit**](https://github.com/makerkit/react-native-expo-turbo-saas-kit) | 137 | MIT | MakerKit Expo and React Native starter with Supabase auth, protected routes, TypeScript, user profile management, and shared conventions intended... |
 | [**Expo Supabase Starter Kit**](https://github.com/robertguss/expo-supabase-starter-kit) | 5 | - | Expo and React Native starter with Supabase auth, Expo Router, NativeWind-style styling, cached data fetching, state management, analytics,... |
 | [**ExpoBase**](https://expobase.dev/) | - | Commercial | Commercial Expo boilerplate with Supabase authentication, mobile payments, push notifications, analytics, Sentry error tracking, i18n, theming,... |
 | [**ExpoBoilerplate**](https://expoboilerplate.com/en) | - | Commercial | Commercial Expo boilerplate with Supabase or Firebase authentication, database persistence, in-app purchases, push notifications, analytics,... |
@@ -433,7 +433,7 @@ Missing something? [Submit an issue](https://github.com/moshehbenavraham/Ultimat
 - **Total Boilerplates:** 132
 - **Ecosystems:** 9
 - **Categories:** 23
-- **Last Generated:** 2026-11-15
+- **Last Generated:** 2026-12-01
 
 ---
 

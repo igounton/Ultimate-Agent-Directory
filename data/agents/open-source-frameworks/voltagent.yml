@@ -5,7 +5,7 @@ description: Open-source TypeScript AI agent framework and engineering platform 
   memory, tool use, MCP integration, and an optional cloud console.
 github_repo: VoltAgent/voltagent
 documentation_url: https://voltagent.dev
-github_stars: 10978
+github_stars: 11029
 last_updated: '2026-11-06'
 is_archived: false
 category: open-source-frameworks

@@ -5,8 +5,8 @@ description: Enterprise-grade open-source framework designed for scaling hierarc
   managing large-scale multi-agent systems with hierarchical coordination, task distribution,
   and centralized monitoring for production deployments.
 github_repo: kyegomez/swarms
-github_stars: 7380
-last_updated: '2026-11-15'
+github_stars: 7409
+last_updated: '2026-12-01'
 is_archived: false
 category: open-source-frameworks
 added_date: '2025-11-05'

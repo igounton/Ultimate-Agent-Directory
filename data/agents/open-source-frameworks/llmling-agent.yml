@@ -4,8 +4,8 @@ description: Multi-agent workflow tool with YAML and programmatic support, inclu
   human-in-the-loop capabilities. Enables declarative agent workflow definition with
   configuration-driven approach for building complex multi-agent systems.
 github_repo: phil65/llmling-agent
-github_stars: 200
-last_updated: '2026-04-25'
+github_stars: 203
+last_updated: '2026-11-30'
 is_archived: false
 category: open-source-frameworks
 added_date: '2025-11-05'

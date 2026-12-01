@@ -5,7 +5,7 @@ description: Portable YouTube Transcript API skills for AI agents. Adds transcri
   Agent, OpenClaw, Claude Code, Cursor, and Windsurf.
 github_repo: ZeroPointRepo/youtube-skills
 last_updated: '2026-11-03'
-github_stars: 1207
+github_stars: 1248
 is_archived: false
 category: hermes-agent-ecosystem
 added_date: '2026-05-04'
